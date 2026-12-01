@@ -4,7 +4,8 @@
 #
 # Usage: run-benchmarks.sh [OUT_DIR]
 #
-#   OUT_DIR  where to write results (default: ./results/<host>-<arch>)
+#   OUT_DIR  where to write results (default:
+#            ./results/<blqsort version>/<host>-<arch>)
 #
 # The blqsort version measured is the one go.mod requires; env.txt records
 # it next to the commit of this repository.
@@ -28,7 +29,8 @@ set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 host=$(hostname -s)
 arch=$(uname -m)
-out=${1:-"$PWD/results/$host-$arch"}
+version=$(cd "$here" && go list -m -f '{{.Version}}' github.com/dlm/blqsort)
+out=${1:-"$PWD/results/$version/$host-$arch"}
 mkdir -p "$out"
 out=$(cd "$out" && pwd)
 

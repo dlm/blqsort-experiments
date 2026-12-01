@@ -1,0 +1,595 @@
+goos: linux
+goarch: amd64
+pkg: github.com/dlm/blqsort-experiments
+cpu: Intel(R) Core(TM) Ultra X7 358H
+BenchmarkContenders/int64/n=1000/std         	  185348	      6376 ns/op
+BenchmarkContenders/int64/n=1000/std         	  188996	      6323 ns/op
+BenchmarkContenders/int64/n=1000/std         	  189009	      6369 ns/op
+BenchmarkContenders/int64/n=1000/std         	  188959	      6386 ns/op
+BenchmarkContenders/int64/n=1000/std         	  190083	      6388 ns/op
+BenchmarkContenders/float64/n=1000/std       	  120273	      9192 ns/op
+BenchmarkContenders/float64/n=1000/std       	  131337	      9159 ns/op
+BenchmarkContenders/float64/n=1000/std       	  130524	      9187 ns/op
+BenchmarkContenders/float64/n=1000/std       	  131848	      9179 ns/op
+BenchmarkContenders/float64/n=1000/std       	  131094	      9154 ns/op
+BenchmarkContenders/fewunique/n=1000/std     	  511294	      2352 ns/op
+BenchmarkContenders/fewunique/n=1000/std     	  518157	      2363 ns/op
+BenchmarkContenders/fewunique/n=1000/std     	  501872	      2347 ns/op
+BenchmarkContenders/fewunique/n=1000/std     	  510952	      2341 ns/op
+BenchmarkContenders/fewunique/n=1000/std     	  517363	      2338 ns/op
+BenchmarkContenders/int64/n=1000/pdq-go      	  176073	      6201 ns/op
+BenchmarkContenders/int64/n=1000/pdq-go      	  198447	      6098 ns/op
+BenchmarkContenders/int64/n=1000/pdq-go      	  195050	      6136 ns/op
+BenchmarkContenders/int64/n=1000/pdq-go      	  195632	      6220 ns/op
+BenchmarkContenders/int64/n=1000/pdq-go      	  193318	      6185 ns/op
+BenchmarkContenders/float64/n=1000/pdq-go    	  179376	      6670 ns/op
+BenchmarkContenders/float64/n=1000/pdq-go    	  182671	      6517 ns/op
+BenchmarkContenders/float64/n=1000/pdq-go    	  185674	      6570 ns/op
+BenchmarkContenders/float64/n=1000/pdq-go    	  184677	      6557 ns/op
+BenchmarkContenders/float64/n=1000/pdq-go    	  182318	      6587 ns/op
+BenchmarkContenders/fewunique/n=1000/pdq-go  	  543775	      2229 ns/op
+BenchmarkContenders/fewunique/n=1000/pdq-go  	  556011	      2235 ns/op
+BenchmarkContenders/fewunique/n=1000/pdq-go  	  543798	      2231 ns/op
+BenchmarkContenders/fewunique/n=1000/pdq-go  	  545214	      2196 ns/op
+BenchmarkContenders/fewunique/n=1000/pdq-go  	  551542	      2217 ns/op
+BenchmarkContenders/int64/n=1000/pdq-branchless         	  126644	      9429 ns/op
+BenchmarkContenders/int64/n=1000/pdq-branchless         	  128044	      9403 ns/op
+BenchmarkContenders/int64/n=1000/pdq-branchless         	  127286	      9454 ns/op
+BenchmarkContenders/int64/n=1000/pdq-branchless         	  127525	      9406 ns/op
+BenchmarkContenders/int64/n=1000/pdq-branchless         	  127390	      9394 ns/op
+BenchmarkContenders/float64/n=1000/pdq-branchless       	  118791	     10088 ns/op
+BenchmarkContenders/float64/n=1000/pdq-branchless       	  118411	     10358 ns/op
+BenchmarkContenders/float64/n=1000/pdq-branchless       	  115587	     10388 ns/op
+BenchmarkContenders/float64/n=1000/pdq-branchless       	  115801	     10394 ns/op
+BenchmarkContenders/float64/n=1000/pdq-branchless       	  114248	     10426 ns/op
+BenchmarkContenders/fewunique/n=1000/pdq-branchless     	  261060	      4592 ns/op
+BenchmarkContenders/fewunique/n=1000/pdq-branchless     	  260479	      4595 ns/op
+BenchmarkContenders/fewunique/n=1000/pdq-branchless     	  261986	      4592 ns/op
+BenchmarkContenders/fewunique/n=1000/pdq-branchless     	  264745	      4567 ns/op
+BenchmarkContenders/fewunique/n=1000/pdq-branchless     	  263408	      4592 ns/op
+BenchmarkContenders/int64/n=1000/blq                    	  179367	      6710 ns/op
+BenchmarkContenders/int64/n=1000/blq                    	  179172	      6726 ns/op
+BenchmarkContenders/int64/n=1000/blq                    	  178368	      6718 ns/op
+BenchmarkContenders/int64/n=1000/blq                    	  179362	      6703 ns/op
+BenchmarkContenders/int64/n=1000/blq                    	  178846	      6704 ns/op
+BenchmarkContenders/float64/n=1000/blq                  	  169401	      7009 ns/op
+BenchmarkContenders/float64/n=1000/blq                  	  171837	      7002 ns/op
+BenchmarkContenders/float64/n=1000/blq                  	  171405	      7014 ns/op
+BenchmarkContenders/float64/n=1000/blq                  	  171794	      7008 ns/op
+BenchmarkContenders/float64/n=1000/blq                  	  170486	      7027 ns/op
+BenchmarkContenders/fewunique/n=1000/blq                	  439030	      2743 ns/op
+BenchmarkContenders/fewunique/n=1000/blq                	  440553	      2751 ns/op
+BenchmarkContenders/fewunique/n=1000/blq                	  440726	      2755 ns/op
+BenchmarkContenders/fewunique/n=1000/blq                	  436232	      2761 ns/op
+BenchmarkContenders/fewunique/n=1000/blq                	  435777	      2756 ns/op
+BenchmarkContenders/int64/n=100000/std                  	     250	   4761565 ns/op
+BenchmarkContenders/int64/n=100000/std                  	     253	   4748499 ns/op
+BenchmarkContenders/int64/n=100000/std                  	     252	   4748886 ns/op
+BenchmarkContenders/int64/n=100000/std                  	     252	   4750291 ns/op
+BenchmarkContenders/int64/n=100000/std                  	     252	   4756757 ns/op
+BenchmarkContenders/float64/n=100000/std                	     187	   6406985 ns/op
+BenchmarkContenders/float64/n=100000/std                	     187	   6401634 ns/op
+BenchmarkContenders/float64/n=100000/std                	     187	   6385647 ns/op
+BenchmarkContenders/float64/n=100000/std                	     187	   6398338 ns/op
+BenchmarkContenders/float64/n=100000/std                	     187	   6386609 ns/op
+BenchmarkContenders/fewunique/n=100000/std              	    1290	    919075 ns/op
+BenchmarkContenders/fewunique/n=100000/std              	    1305	    916783 ns/op
+BenchmarkContenders/fewunique/n=100000/std              	    1304	    917713 ns/op
+BenchmarkContenders/fewunique/n=100000/std              	    1308	    917402 ns/op
+BenchmarkContenders/fewunique/n=100000/std              	    1309	    917143 ns/op
+BenchmarkContenders/int64/n=100000/pdq-go               	     255	   4675119 ns/op
+BenchmarkContenders/int64/n=100000/pdq-go               	     256	   4659674 ns/op
+BenchmarkContenders/int64/n=100000/pdq-go               	     255	   4676025 ns/op
+BenchmarkContenders/int64/n=100000/pdq-go               	     255	   4675031 ns/op
+BenchmarkContenders/int64/n=100000/pdq-go               	     256	   4664671 ns/op
+BenchmarkContenders/float64/n=100000/pdq-go             	     216	   5526161 ns/op
+BenchmarkContenders/float64/n=100000/pdq-go             	     217	   5514554 ns/op
+BenchmarkContenders/float64/n=100000/pdq-go             	     216	   5519292 ns/op
+BenchmarkContenders/float64/n=100000/pdq-go             	     217	   5513290 ns/op
+BenchmarkContenders/float64/n=100000/pdq-go             	     217	   5512160 ns/op
+BenchmarkContenders/fewunique/n=100000/pdq-go           	    1311	    908134 ns/op
+BenchmarkContenders/fewunique/n=100000/pdq-go           	    1321	    901980 ns/op
+BenchmarkContenders/fewunique/n=100000/pdq-go           	    1335	    900724 ns/op
+BenchmarkContenders/fewunique/n=100000/pdq-go           	    1332	    902238 ns/op
+BenchmarkContenders/fewunique/n=100000/pdq-go           	    1326	    902824 ns/op
+BenchmarkContenders/int64/n=100000/pdq-branchless       	     400	   2986428 ns/op
+BenchmarkContenders/int64/n=100000/pdq-branchless       	     400	   2987153 ns/op
+BenchmarkContenders/int64/n=100000/pdq-branchless       	     400	   2991393 ns/op
+BenchmarkContenders/int64/n=100000/pdq-branchless       	     399	   2998343 ns/op
+BenchmarkContenders/int64/n=100000/pdq-branchless       	     400	   2987191 ns/op
+BenchmarkContenders/float64/n=100000/pdq-branchless     	     369	   3237324 ns/op
+BenchmarkContenders/float64/n=100000/pdq-branchless     	     370	   3235097 ns/op
+BenchmarkContenders/float64/n=100000/pdq-branchless     	     369	   3242394 ns/op
+BenchmarkContenders/float64/n=100000/pdq-branchless     	     370	   3240073 ns/op
+BenchmarkContenders/float64/n=100000/pdq-branchless     	     369	   3238942 ns/op
+BenchmarkContenders/fewunique/n=100000/pdq-branchless   	    2365	    499723 ns/op
+BenchmarkContenders/fewunique/n=100000/pdq-branchless   	    2431	    495542 ns/op
+BenchmarkContenders/fewunique/n=100000/pdq-branchless   	    2436	    493116 ns/op
+BenchmarkContenders/fewunique/n=100000/pdq-branchless   	    2442	    492136 ns/op
+BenchmarkContenders/fewunique/n=100000/pdq-branchless   	    2434	    495123 ns/op
+BenchmarkContenders/int64/n=100000/blq                  	     610	   1958323 ns/op
+BenchmarkContenders/int64/n=100000/blq                  	     613	   1958321 ns/op
+BenchmarkContenders/int64/n=100000/blq                  	     610	   1958949 ns/op
+BenchmarkContenders/int64/n=100000/blq                  	     609	   1961861 ns/op
+BenchmarkContenders/int64/n=100000/blq                  	     610	   1963378 ns/op
+BenchmarkContenders/float64/n=100000/blq                	     499	   2391024 ns/op
+BenchmarkContenders/float64/n=100000/blq                	     502	   2385040 ns/op
+BenchmarkContenders/float64/n=100000/blq                	     504	   2386377 ns/op
+BenchmarkContenders/float64/n=100000/blq                	     500	   2390847 ns/op
+BenchmarkContenders/float64/n=100000/blq                	     499	   2395218 ns/op
+BenchmarkContenders/fewunique/n=100000/blq              	    3428	    338599 ns/op
+BenchmarkContenders/fewunique/n=100000/blq              	    3558	    332193 ns/op
+BenchmarkContenders/fewunique/n=100000/blq              	    3582	    330725 ns/op
+BenchmarkContenders/fewunique/n=100000/blq              	    3583	    330355 ns/op
+BenchmarkContenders/fewunique/n=100000/blq              	    3603	    328827 ns/op
+BenchmarkContenders/int64/n=1000000/std                 	      20	  57222452 ns/op
+BenchmarkContenders/int64/n=1000000/std                 	      20	  57285526 ns/op
+BenchmarkContenders/int64/n=1000000/std                 	      20	  56762048 ns/op
+BenchmarkContenders/int64/n=1000000/std                 	      20	  56921160 ns/op
+BenchmarkContenders/int64/n=1000000/std                 	      20	  57004134 ns/op
+BenchmarkContenders/float64/n=1000000/std               	      15	  76201919 ns/op
+BenchmarkContenders/float64/n=1000000/std               	      15	  76104412 ns/op
+BenchmarkContenders/float64/n=1000000/std               	      15	  76207864 ns/op
+BenchmarkContenders/float64/n=1000000/std               	      15	  76150923 ns/op
+BenchmarkContenders/float64/n=1000000/std               	      15	  76095563 ns/op
+BenchmarkContenders/fewunique/n=1000000/std             	     129	   9185779 ns/op
+BenchmarkContenders/fewunique/n=1000000/std             	     129	   9190539 ns/op
+BenchmarkContenders/fewunique/n=1000000/std             	     129	   9182816 ns/op
+BenchmarkContenders/fewunique/n=1000000/std             	     129	   9184605 ns/op
+BenchmarkContenders/fewunique/n=1000000/std             	     130	   9163285 ns/op
+BenchmarkContenders/int64/n=1000000/pdq-go              	      20	  56183033 ns/op
+BenchmarkContenders/int64/n=1000000/pdq-go              	      20	  56309577 ns/op
+BenchmarkContenders/int64/n=1000000/pdq-go              	      20	  55800427 ns/op
+BenchmarkContenders/int64/n=1000000/pdq-go              	      20	  56029646 ns/op
+BenchmarkContenders/int64/n=1000000/pdq-go              	      20	  55747233 ns/op
+BenchmarkContenders/float64/n=1000000/pdq-go            	      18	  66308304 ns/op
+BenchmarkContenders/float64/n=1000000/pdq-go            	      18	  66291500 ns/op
+BenchmarkContenders/float64/n=1000000/pdq-go            	      18	  66291873 ns/op
+BenchmarkContenders/float64/n=1000000/pdq-go            	      18	  66319034 ns/op
+BenchmarkContenders/float64/n=1000000/pdq-go            	      18	  66257194 ns/op
+BenchmarkContenders/fewunique/n=1000000/pdq-go          	     135	   8842431 ns/op
+BenchmarkContenders/fewunique/n=1000000/pdq-go          	     134	   8861409 ns/op
+BenchmarkContenders/fewunique/n=1000000/pdq-go          	     134	   8915357 ns/op
+BenchmarkContenders/fewunique/n=1000000/pdq-go          	     134	   8867431 ns/op
+BenchmarkContenders/fewunique/n=1000000/pdq-go          	     134	   8884795 ns/op
+BenchmarkContenders/int64/n=1000000/pdq-branchless      	      33	  35425442 ns/op
+BenchmarkContenders/int64/n=1000000/pdq-branchless      	      33	  35260828 ns/op
+BenchmarkContenders/int64/n=1000000/pdq-branchless      	      33	  35332847 ns/op
+BenchmarkContenders/int64/n=1000000/pdq-branchless      	      33	  35336256 ns/op
+BenchmarkContenders/int64/n=1000000/pdq-branchless      	      33	  35432553 ns/op
+BenchmarkContenders/float64/n=1000000/pdq-branchless    	      32	  36775306 ns/op
+BenchmarkContenders/float64/n=1000000/pdq-branchless    	      32	  36920593 ns/op
+BenchmarkContenders/float64/n=1000000/pdq-branchless    	      32	  36869760 ns/op
+BenchmarkContenders/float64/n=1000000/pdq-branchless    	      32	  36885522 ns/op
+BenchmarkContenders/float64/n=1000000/pdq-branchless    	      32	  36816208 ns/op
+BenchmarkContenders/fewunique/n=1000000/pdq-branchless  	     220	   5416615 ns/op
+BenchmarkContenders/fewunique/n=1000000/pdq-branchless  	     219	   5441993 ns/op
+BenchmarkContenders/fewunique/n=1000000/pdq-branchless  	     220	   5429379 ns/op
+BenchmarkContenders/fewunique/n=1000000/pdq-branchless  	     218	   5465936 ns/op
+BenchmarkContenders/fewunique/n=1000000/pdq-branchless  	     220	   5420215 ns/op
+BenchmarkContenders/int64/n=1000000/blq                 	      51	  22004417 ns/op
+BenchmarkContenders/int64/n=1000000/blq                 	      54	  22012856 ns/op
+BenchmarkContenders/int64/n=1000000/blq                 	      54	  22007480 ns/op
+BenchmarkContenders/int64/n=1000000/blq                 	      54	  21997539 ns/op
+BenchmarkContenders/int64/n=1000000/blq                 	      54	  21991901 ns/op
+BenchmarkContenders/float64/n=1000000/blq               	      44	  26613372 ns/op
+BenchmarkContenders/float64/n=1000000/blq               	      44	  26639790 ns/op
+BenchmarkContenders/float64/n=1000000/blq               	      44	  26605415 ns/op
+BenchmarkContenders/float64/n=1000000/blq               	      44	  26647640 ns/op
+BenchmarkContenders/float64/n=1000000/blq               	      44	  26593154 ns/op
+BenchmarkContenders/fewunique/n=1000000/blq             	     290	   4132974 ns/op
+BenchmarkContenders/fewunique/n=1000000/blq             	     290	   4122673 ns/op
+BenchmarkContenders/fewunique/n=1000000/blq             	     290	   4125405 ns/op
+BenchmarkContenders/fewunique/n=1000000/blq             	     290	   4125413 ns/op
+BenchmarkContenders/fewunique/n=1000000/blq             	     290	   4127259 ns/op
+BenchmarkContenders/int64/n=10000000/std                	       2	 672316073 ns/op
+BenchmarkContenders/int64/n=10000000/std                	       2	 674199151 ns/op
+BenchmarkContenders/int64/n=10000000/std                	       2	 675034834 ns/op
+BenchmarkContenders/int64/n=10000000/std                	       2	 676679731 ns/op
+BenchmarkContenders/int64/n=10000000/std                	       2	 673919347 ns/op
+BenchmarkContenders/float64/n=10000000/std              	       2	 885834774 ns/op
+BenchmarkContenders/float64/n=10000000/std              	       2	 886637528 ns/op
+BenchmarkContenders/float64/n=10000000/std              	       2	 886150167 ns/op
+BenchmarkContenders/float64/n=10000000/std              	       2	 883634286 ns/op
+BenchmarkContenders/float64/n=10000000/std              	       2	 884270452 ns/op
+BenchmarkContenders/fewunique/n=10000000/std            	      12	  96052280 ns/op
+BenchmarkContenders/fewunique/n=10000000/std            	      12	  95930737 ns/op
+BenchmarkContenders/fewunique/n=10000000/std            	      12	  96050984 ns/op
+BenchmarkContenders/fewunique/n=10000000/std            	      12	  96137766 ns/op
+BenchmarkContenders/fewunique/n=10000000/std            	      12	  96014613 ns/op
+BenchmarkContenders/int64/n=10000000/pdq-go             	       2	 658014412 ns/op
+BenchmarkContenders/int64/n=10000000/pdq-go             	       2	 657990084 ns/op
+BenchmarkContenders/int64/n=10000000/pdq-go             	       2	 659159544 ns/op
+BenchmarkContenders/int64/n=10000000/pdq-go             	       2	 661221901 ns/op
+BenchmarkContenders/int64/n=10000000/pdq-go             	       2	 660721248 ns/op
+BenchmarkContenders/float64/n=10000000/pdq-go           	       2	 771293575 ns/op
+BenchmarkContenders/float64/n=10000000/pdq-go           	       2	 770536694 ns/op
+BenchmarkContenders/float64/n=10000000/pdq-go           	       2	 771319334 ns/op
+BenchmarkContenders/float64/n=10000000/pdq-go           	       2	 771073310 ns/op
+BenchmarkContenders/float64/n=10000000/pdq-go           	       2	 771361486 ns/op
+BenchmarkContenders/fewunique/n=10000000/pdq-go         	      12	  93654084 ns/op
+BenchmarkContenders/fewunique/n=10000000/pdq-go         	      12	  93784294 ns/op
+BenchmarkContenders/fewunique/n=10000000/pdq-go         	      12	  93517252 ns/op
+BenchmarkContenders/fewunique/n=10000000/pdq-go         	      12	  93536844 ns/op
+BenchmarkContenders/fewunique/n=10000000/pdq-go         	      12	  93661150 ns/op
+BenchmarkContenders/int64/n=10000000/pdq-branchless     	       3	 401017840 ns/op
+BenchmarkContenders/int64/n=10000000/pdq-branchless     	       3	 399171015 ns/op
+BenchmarkContenders/int64/n=10000000/pdq-branchless     	       3	 401394791 ns/op
+BenchmarkContenders/int64/n=10000000/pdq-branchless     	       3	 400554866 ns/op
+BenchmarkContenders/int64/n=10000000/pdq-branchless     	       3	 401293382 ns/op
+BenchmarkContenders/float64/n=10000000/pdq-branchless   	       3	 413811364 ns/op
+BenchmarkContenders/float64/n=10000000/pdq-branchless   	       3	 414053139 ns/op
+BenchmarkContenders/float64/n=10000000/pdq-branchless   	       3	 413994609 ns/op
+BenchmarkContenders/float64/n=10000000/pdq-branchless   	       3	 414238875 ns/op
+BenchmarkContenders/float64/n=10000000/pdq-branchless   	       3	 414191218 ns/op
+BenchmarkContenders/fewunique/n=10000000/pdq-branchless 	      19	  62372134 ns/op
+BenchmarkContenders/fewunique/n=10000000/pdq-branchless 	      18	  62411111 ns/op
+BenchmarkContenders/fewunique/n=10000000/pdq-branchless 	      18	  62398207 ns/op
+BenchmarkContenders/fewunique/n=10000000/pdq-branchless 	      19	  62630022 ns/op
+BenchmarkContenders/fewunique/n=10000000/pdq-branchless 	      18	  62434621 ns/op
+BenchmarkContenders/int64/n=10000000/blq                	       4	 258601484 ns/op
+BenchmarkContenders/int64/n=10000000/blq                	       4	 258067345 ns/op
+BenchmarkContenders/int64/n=10000000/blq                	       4	 258506457 ns/op
+BenchmarkContenders/int64/n=10000000/blq                	       4	 257601201 ns/op
+BenchmarkContenders/int64/n=10000000/blq                	       4	 257829291 ns/op
+BenchmarkContenders/float64/n=10000000/blq              	       4	 309002000 ns/op
+BenchmarkContenders/float64/n=10000000/blq              	       4	 309286980 ns/op
+BenchmarkContenders/float64/n=10000000/blq              	       4	 309770219 ns/op
+BenchmarkContenders/float64/n=10000000/blq              	       4	 308950167 ns/op
+BenchmarkContenders/float64/n=10000000/blq              	       4	 309664217 ns/op
+BenchmarkContenders/fewunique/n=10000000/blq            	      27	  42029935 ns/op
+BenchmarkContenders/fewunique/n=10000000/blq            	      27	  41924142 ns/op
+BenchmarkContenders/fewunique/n=10000000/blq            	      27	  41843423 ns/op
+BenchmarkContenders/fewunique/n=10000000/blq            	      27	  41926629 ns/op
+BenchmarkContenders/fewunique/n=10000000/blq            	      27	  42035166 ns/op
+BenchmarkLibraries/int64/n=1000/slices.Sort             	  181188	      6490 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/slices.Sort             	  177462	      6380 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/slices.Sort             	  185556	      6429 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/slices.Sort             	  187590	      6364 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/slices.Sort             	  188986	      6370 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/blqsort.Sort            	  179209	      6681 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/blqsort.Sort            	  173745	      6905 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/blqsort.Sort            	  178534	      6714 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/blqsort.Sort            	  177918	      6726 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/blqsort.Sort            	  178699	      6707 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/zermelo.Sort            	   51638	     23167 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000/zermelo.Sort            	   51405	     23271 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000/zermelo.Sort            	   51559	     23292 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000/zermelo.Sort            	   51524	     23267 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000/zermelo.Sort            	   51067	     23346 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000/zermelo.SortBYOB        	   53360	     22483 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/zermelo.SortBYOB        	   53031	     22551 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/zermelo.SortBYOB        	   53071	     22665 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/zermelo.SortBYOB        	   53479	     22433 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/zermelo.SortBYOB        	   52908	     22614 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000/sorty.SortSlice         	  171030	      6432 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000/sorty.SortSlice         	  179395	      6949 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000/sorty.SortSlice         	  177146	      7168 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000/sorty.SortSlice         	  141025	      7393 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000/sorty.SortSlice         	  184180	      7348 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000/slices.Sort           	  120392	      9109 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/slices.Sort           	  132235	      9057 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/slices.Sort           	  132630	      9041 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/slices.Sort           	  128769	      9167 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/slices.Sort           	  130190	      9134 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/blqsort.Sort          	  169738	      6980 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/blqsort.Sort          	  172524	      6974 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/blqsort.Sort          	  171280	      6985 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/blqsort.Sort          	  171003	      6988 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/blqsort.Sort          	  171489	      7002 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/zermelo.SortFloats    	   61336	     19454 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000/zermelo.SortFloats    	   61683	     19400 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000/zermelo.SortFloats    	   62078	     19344 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000/zermelo.SortFloats    	   59464	     20029 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000/zermelo.SortFloats    	   60855	     19675 ns/op	    8192 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000/zermelo.SortFloatsBYOB         	   61630	     19425 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/zermelo.SortFloatsBYOB         	   65564	     18291 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/zermelo.SortFloatsBYOB         	   64623	     18621 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/zermelo.SortFloatsBYOB         	   63554	     18939 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/zermelo.SortFloatsBYOB         	   60072	     19883 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000/sorty.SortSlice                	  144214	      7912 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000/sorty.SortSlice                	  152043	      7884 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000/sorty.SortSlice                	  152570	      7883 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000/sorty.SortSlice                	  151560	      7912 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000/sorty.SortSlice                	  151681	      7815 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=100000/slices.Sort                    	     252	   4744893 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/slices.Sort                    	     252	   4731324 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/slices.Sort                    	     253	   4723334 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/slices.Sort                    	     253	   4723838 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/slices.Sort                    	     252	   4742027 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/blqsort.Sort                   	     608	   1961240 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/blqsort.Sort                   	     610	   1961589 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/blqsort.Sort                   	     610	   1960930 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/blqsort.Sort                   	     610	   1961371 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/blqsort.Sort                   	     610	   1962435 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/zermelo.Sort                   	     522	   2263999 ns/op	  802816 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=100000/zermelo.Sort                   	     524	   2284933 ns/op	  802816 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=100000/zermelo.Sort                   	     523	   2281118 ns/op	  802816 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=100000/zermelo.Sort                   	     526	   2261510 ns/op	  802816 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=100000/zermelo.Sort                   	     525	   2277803 ns/op	  802816 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=100000/zermelo.SortBYOB               	     534	   2235680 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/zermelo.SortBYOB               	     536	   2232494 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/zermelo.SortBYOB               	     538	   2219748 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/zermelo.SortBYOB               	     542	   2210853 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/zermelo.SortBYOB               	     538	   2216048 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=100000/sorty.SortSlice                	     292	   4068250 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=100000/sorty.SortSlice                	     298	   4058309 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=100000/sorty.SortSlice                	     300	   3990607 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=100000/sorty.SortSlice                	     300	   3989561 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=100000/sorty.SortSlice                	     300	   3996722 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=100000/slices.Sort                  	     187	   6373129 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/slices.Sort                  	     187	   6380846 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/slices.Sort                  	     187	   6388513 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/slices.Sort                  	     187	   6385090 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/slices.Sort                  	     187	   6389734 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/blqsort.Sort                 	     498	   2387197 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/blqsort.Sort                 	     504	   2380055 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/blqsort.Sort                 	     504	   2379783 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/blqsort.Sort                 	     504	   2377786 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/blqsort.Sort                 	     504	   2379376 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/zermelo.SortFloats           	     542	   2190309 ns/op	  802816 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=100000/zermelo.SortFloats           	     547	   2188406 ns/op	  802816 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=100000/zermelo.SortFloats           	     547	   2186531 ns/op	  802816 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=100000/zermelo.SortFloats           	     548	   2189209 ns/op	  802816 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=100000/zermelo.SortFloats           	     549	   2184639 ns/op	  802816 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=100000/zermelo.SortFloatsBYOB       	     555	   2144701 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/zermelo.SortFloatsBYOB       	     556	   2142039 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/zermelo.SortFloatsBYOB       	     558	   2145756 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/zermelo.SortFloatsBYOB       	     560	   2141281 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/zermelo.SortFloatsBYOB       	     558	   2142594 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=100000/sorty.SortSlice              	     248	   4812802 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=100000/sorty.SortSlice              	     248	   4822345 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=100000/sorty.SortSlice              	     248	   4814818 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=100000/sorty.SortSlice              	     248	   4809813 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=100000/sorty.SortSlice              	     248	   4812004 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000000/slices.Sort                   	      20	  56683434 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/slices.Sort                   	      20	  56736233 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/slices.Sort                   	      20	  56780507 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/slices.Sort                   	      20	  56612344 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/slices.Sort                   	      20	  56745149 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/blqsort.Sort                  	      54	  21909858 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/blqsort.Sort                  	      54	  21916205 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/blqsort.Sort                  	      54	  21908025 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/blqsort.Sort                  	      54	  21899960 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/blqsort.Sort                  	      54	  21915055 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/zermelo.Sort                  	      48	  23588254 ns/op	 8003584 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000000/zermelo.Sort                  	      49	  23600297 ns/op	 8003584 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000000/zermelo.Sort                  	      48	  23560970 ns/op	 8003584 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000000/zermelo.Sort                  	      48	  23645819 ns/op	 8003584 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000000/zermelo.Sort                  	      49	  23556731 ns/op	 8003584 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000000/zermelo.SortBYOB              	      45	  22871091 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/zermelo.SortBYOB              	      50	  22813277 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/zermelo.SortBYOB              	      51	  22768404 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/zermelo.SortBYOB              	      51	  22736262 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/zermelo.SortBYOB              	      51	  22706723 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=1000000/sorty.SortSlice               	      24	  49894035 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000000/sorty.SortSlice               	      24	  49737776 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000000/sorty.SortSlice               	      24	  49483581 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000000/sorty.SortSlice               	      24	  49492941 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=1000000/sorty.SortSlice               	      24	  49436619 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000000/slices.Sort                 	      15	  75941443 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/slices.Sort                 	      14	  76006874 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/slices.Sort                 	      15	  75955144 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/slices.Sort                 	      15	  75876675 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/slices.Sort                 	      15	  75861613 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/blqsort.Sort                	      44	  26511928 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/blqsort.Sort                	      44	  26551838 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/blqsort.Sort                	      44	  26520212 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/blqsort.Sort                	      44	  26517474 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/blqsort.Sort                	      44	  26562955 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/zermelo.SortFloats          	      45	  22868263 ns/op	 8003584 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000000/zermelo.SortFloats          	      52	  22646906 ns/op	 8003584 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000000/zermelo.SortFloats          	      51	  22642867 ns/op	 8003584 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000000/zermelo.SortFloats          	      52	  22739074 ns/op	 8003584 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000000/zermelo.SortFloats          	      52	  22641491 ns/op	 8003584 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000000/zermelo.SortFloatsBYOB      	      48	  22223791 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/zermelo.SortFloatsBYOB      	      49	  22259390 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/zermelo.SortFloatsBYOB      	      51	  22193450 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/zermelo.SortFloatsBYOB      	      54	  22183986 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/zermelo.SortFloatsBYOB      	      52	  22176033 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=1000000/sorty.SortSlice             	      19	  59486504 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000000/sorty.SortSlice             	      19	  59459185 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000000/sorty.SortSlice             	      19	  59517087 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000000/sorty.SortSlice             	      19	  59485976 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=1000000/sorty.SortSlice             	      19	  59520696 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=10000000/slices.Sort                  	       2	 670373724 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/slices.Sort                  	       2	 668950788 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/slices.Sort                  	       2	 668964912 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/slices.Sort                  	       2	 669363776 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/slices.Sort                  	       2	 667745245 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/blqsort.Sort                 	       4	 257331457 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/blqsort.Sort                 	       4	 257639790 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/blqsort.Sort                 	       4	 257669501 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/blqsort.Sort                 	       4	 257523796 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/blqsort.Sort                 	       4	 257649819 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/zermelo.Sort                 	       4	 274137814 ns/op	80003072 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=10000000/zermelo.Sort                 	       4	 267651659 ns/op	80003072 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=10000000/zermelo.Sort                 	       4	 265089448 ns/op	80003072 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=10000000/zermelo.Sort                 	       4	 268379728 ns/op	80003072 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=10000000/zermelo.Sort                 	       4	 267818682 ns/op	80003072 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=10000000/zermelo.SortBYOB             	       4	 261786060 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/zermelo.SortBYOB             	       4	 260109086 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/zermelo.SortBYOB             	       4	 258440466 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/zermelo.SortBYOB             	       4	 257150746 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/zermelo.SortBYOB             	       4	 257850968 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/int64/n=10000000/sorty.SortSlice              	       2	 585815638 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=10000000/sorty.SortSlice              	       2	 588469879 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=10000000/sorty.SortSlice              	       2	 592406244 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=10000000/sorty.SortSlice              	       2	 594560281 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/int64/n=10000000/sorty.SortSlice              	       2	 595830316 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=10000000/slices.Sort                	       2	 886056434 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/slices.Sort                	       2	 891795478 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/slices.Sort                	       2	 884592974 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/slices.Sort                	       2	 885136470 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/slices.Sort                	       2	 886062200 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/blqsort.Sort               	       4	 308558504 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/blqsort.Sort               	       4	 309315649 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/blqsort.Sort               	       4	 308393542 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/blqsort.Sort               	       4	 308638127 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/blqsort.Sort               	       4	 309012172 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/zermelo.SortFloats         	       4	 262918530 ns/op	80003072 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=10000000/zermelo.SortFloats         	       5	 250494477 ns/op	80003072 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=10000000/zermelo.SortFloats         	       5	 247471837 ns/op	80003072 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=10000000/zermelo.SortFloats         	       5	 247568464 ns/op	80003072 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=10000000/zermelo.SortFloats         	       5	 249492374 ns/op	80003072 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=10000000/zermelo.SortFloatsBYOB     	       5	 248169809 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/zermelo.SortFloatsBYOB     	       5	 245959536 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/zermelo.SortFloatsBYOB     	       5	 243649461 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/zermelo.SortFloatsBYOB     	       5	 243445215 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/zermelo.SortFloatsBYOB     	       5	 243450743 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLibraries/float64/n=10000000/sorty.SortSlice            	       2	 701396080 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=10000000/sorty.SortSlice            	       2	 701464850 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=10000000/sorty.SortSlice            	       2	 701021725 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=10000000/sorty.SortSlice            	       2	 700865143 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraries/float64/n=10000000/sorty.SortSlice            	       2	 700765308 ns/op	      24 B/op	       1 allocs/op
+BenchmarkLibraryShapes/random/slices.Sort                        	      19	  57309211 ns/op
+BenchmarkLibraryShapes/random/slices.Sort                        	      19	  57401767 ns/op
+BenchmarkLibraryShapes/random/slices.Sort                        	      20	  56853003 ns/op
+BenchmarkLibraryShapes/random/slices.Sort                        	      20	  56775922 ns/op
+BenchmarkLibraryShapes/random/slices.Sort                        	      20	  56893861 ns/op
+BenchmarkLibraryShapes/random/blqsort.Sort                       	      54	  21922960 ns/op
+BenchmarkLibraryShapes/random/blqsort.Sort                       	      54	  22142300 ns/op
+BenchmarkLibraryShapes/random/blqsort.Sort                       	      51	  22180531 ns/op
+BenchmarkLibraryShapes/random/blqsort.Sort                       	      54	  22005606 ns/op
+BenchmarkLibraryShapes/random/blqsort.Sort                       	      54	  21968641 ns/op
+BenchmarkLibraryShapes/random/zermelo.Sort                       	      46	  23766525 ns/op
+BenchmarkLibraryShapes/random/zermelo.Sort                       	      48	  23439966 ns/op
+BenchmarkLibraryShapes/random/zermelo.Sort                       	      48	  23588186 ns/op
+BenchmarkLibraryShapes/random/zermelo.Sort                       	      49	  23500773 ns/op
+BenchmarkLibraryShapes/random/zermelo.Sort                       	      48	  23489161 ns/op
+BenchmarkLibraryShapes/random/zermelo.SortBYOB                   	      49	  22824624 ns/op
+BenchmarkLibraryShapes/random/zermelo.SortBYOB                   	      50	  22838873 ns/op
+BenchmarkLibraryShapes/random/zermelo.SortBYOB                   	      51	  22823734 ns/op
+BenchmarkLibraryShapes/random/zermelo.SortBYOB                   	      52	  22816580 ns/op
+BenchmarkLibraryShapes/random/zermelo.SortBYOB                   	      51	  22781290 ns/op
+BenchmarkLibraryShapes/random/sorty.SortSlice                    	      24	  48982732 ns/op
+BenchmarkLibraryShapes/random/sorty.SortSlice                    	      24	  49030741 ns/op
+BenchmarkLibraryShapes/random/sorty.SortSlice                    	      24	  49090966 ns/op
+BenchmarkLibraryShapes/random/sorty.SortSlice                    	      24	  49117893 ns/op
+BenchmarkLibraryShapes/random/sorty.SortSlice                    	      24	  49086650 ns/op
+BenchmarkLibraryShapes/fewunique/slices.Sort                     	     121	   9882425 ns/op
+BenchmarkLibraryShapes/fewunique/slices.Sort                     	     121	   9834796 ns/op
+BenchmarkLibraryShapes/fewunique/slices.Sort                     	     121	   9881938 ns/op
+BenchmarkLibraryShapes/fewunique/slices.Sort                     	     121	   9865486 ns/op
+BenchmarkLibraryShapes/fewunique/slices.Sort                     	     121	   9870351 ns/op
+BenchmarkLibraryShapes/fewunique/blqsort.Sort                    	     332	   3607232 ns/op
+BenchmarkLibraryShapes/fewunique/blqsort.Sort                    	     332	   3610024 ns/op
+BenchmarkLibraryShapes/fewunique/blqsort.Sort                    	     332	   3619585 ns/op
+BenchmarkLibraryShapes/fewunique/blqsort.Sort                    	     331	   3611495 ns/op
+BenchmarkLibraryShapes/fewunique/blqsort.Sort                    	     332	   3613196 ns/op
+BenchmarkLibraryShapes/fewunique/zermelo.Sort                    	     224	   5273758 ns/op
+BenchmarkLibraryShapes/fewunique/zermelo.Sort                    	     226	   5240022 ns/op
+BenchmarkLibraryShapes/fewunique/zermelo.Sort                    	     226	   5246346 ns/op
+BenchmarkLibraryShapes/fewunique/zermelo.Sort                    	     228	   5240056 ns/op
+BenchmarkLibraryShapes/fewunique/zermelo.Sort                    	     226	   5249542 ns/op
+BenchmarkLibraryShapes/fewunique/zermelo.SortBYOB                	     253	   4707989 ns/op
+BenchmarkLibraryShapes/fewunique/zermelo.SortBYOB                	     253	   4708059 ns/op
+BenchmarkLibraryShapes/fewunique/zermelo.SortBYOB                	     254	   4698788 ns/op
+BenchmarkLibraryShapes/fewunique/zermelo.SortBYOB                	     254	   4700069 ns/op
+BenchmarkLibraryShapes/fewunique/zermelo.SortBYOB                	     254	   4698677 ns/op
+BenchmarkLibraryShapes/fewunique/sorty.SortSlice                 	      86	  13732389 ns/op
+BenchmarkLibraryShapes/fewunique/sorty.SortSlice                 	      85	  13751056 ns/op
+BenchmarkLibraryShapes/fewunique/sorty.SortSlice                 	      86	  13729369 ns/op
+BenchmarkLibraryShapes/fewunique/sorty.SortSlice                 	      86	  13755723 ns/op
+BenchmarkLibraryShapes/fewunique/sorty.SortSlice                 	      86	  13761892 ns/op
+BenchmarkLibraryShapes/sorted/slices.Sort                        	    3222	    368810 ns/op
+BenchmarkLibraryShapes/sorted/slices.Sort                        	    3228	    369098 ns/op
+BenchmarkLibraryShapes/sorted/slices.Sort                        	    3244	    368689 ns/op
+BenchmarkLibraryShapes/sorted/slices.Sort                        	    3236	    368826 ns/op
+BenchmarkLibraryShapes/sorted/slices.Sort                        	    3237	    368857 ns/op
+BenchmarkLibraryShapes/sorted/blqsort.Sort                       	    4087	    291852 ns/op
+BenchmarkLibraryShapes/sorted/blqsort.Sort                       	    4101	    292270 ns/op
+BenchmarkLibraryShapes/sorted/blqsort.Sort                       	    4059	    292306 ns/op
+BenchmarkLibraryShapes/sorted/blqsort.Sort                       	    4076	    292457 ns/op
+BenchmarkLibraryShapes/sorted/blqsort.Sort                       	    4068	    292464 ns/op
+BenchmarkLibraryShapes/sorted/zermelo.Sort                       	     783	   1373543 ns/op
+BenchmarkLibraryShapes/sorted/zermelo.Sort                       	     886	   1337244 ns/op
+BenchmarkLibraryShapes/sorted/zermelo.Sort                       	     883	   1347652 ns/op
+BenchmarkLibraryShapes/sorted/zermelo.Sort                       	     883	   1339892 ns/op
+BenchmarkLibraryShapes/sorted/zermelo.Sort                       	     884	   1340400 ns/op
+BenchmarkLibraryShapes/sorted/zermelo.SortBYOB                   	    1402	    837172 ns/op
+BenchmarkLibraryShapes/sorted/zermelo.SortBYOB                   	    1411	    836728 ns/op
+BenchmarkLibraryShapes/sorted/zermelo.SortBYOB                   	    1429	    836402 ns/op
+BenchmarkLibraryShapes/sorted/zermelo.SortBYOB                   	    1430	    836886 ns/op
+BenchmarkLibraryShapes/sorted/zermelo.SortBYOB                   	    1431	    835953 ns/op
+BenchmarkLibraryShapes/sorted/sorty.SortSlice                    	     324	   3692708 ns/op
+BenchmarkLibraryShapes/sorted/sorty.SortSlice                    	     324	   3690130 ns/op
+BenchmarkLibraryShapes/sorted/sorty.SortSlice                    	     325	   3689739 ns/op
+BenchmarkLibraryShapes/sorted/sorty.SortSlice                    	     325	   3689849 ns/op
+BenchmarkLibraryShapes/sorted/sorty.SortSlice                    	     324	   3689241 ns/op
+BenchmarkLibraryShapes/reversed/slices.Sort                      	    1893	    628597 ns/op
+BenchmarkLibraryShapes/reversed/slices.Sort                      	    1902	    628428 ns/op
+BenchmarkLibraryShapes/reversed/slices.Sort                      	    1852	    629612 ns/op
+BenchmarkLibraryShapes/reversed/slices.Sort                      	    1904	    629035 ns/op
+BenchmarkLibraryShapes/reversed/slices.Sort                      	    1902	    629174 ns/op
+BenchmarkLibraryShapes/reversed/blqsort.Sort                     	    2043	    590635 ns/op
+BenchmarkLibraryShapes/reversed/blqsort.Sort                     	    2041	    587509 ns/op
+BenchmarkLibraryShapes/reversed/blqsort.Sort                     	    2038	    587721 ns/op
+BenchmarkLibraryShapes/reversed/blqsort.Sort                     	    2037	    587839 ns/op
+BenchmarkLibraryShapes/reversed/blqsort.Sort                     	    2041	    587592 ns/op
+BenchmarkLibraryShapes/reversed/zermelo.Sort                     	      70	  15668814 ns/op
+BenchmarkLibraryShapes/reversed/zermelo.Sort                     	      72	  15676141 ns/op
+BenchmarkLibraryShapes/reversed/zermelo.Sort                     	      76	  15658086 ns/op
+BenchmarkLibraryShapes/reversed/zermelo.Sort                     	      70	  15677550 ns/op
+BenchmarkLibraryShapes/reversed/zermelo.Sort                     	      76	  15639444 ns/op
+BenchmarkLibraryShapes/reversed/zermelo.SortBYOB                 	      74	  14968542 ns/op
+BenchmarkLibraryShapes/reversed/zermelo.SortBYOB                 	      74	  14961562 ns/op
+BenchmarkLibraryShapes/reversed/zermelo.SortBYOB                 	      79	  14938168 ns/op
+BenchmarkLibraryShapes/reversed/zermelo.SortBYOB                 	      79	  14934782 ns/op
+BenchmarkLibraryShapes/reversed/zermelo.SortBYOB                 	      79	  14943507 ns/op
+BenchmarkLibraryShapes/reversed/sorty.SortSlice                  	     306	   3920308 ns/op
+BenchmarkLibraryShapes/reversed/sorty.SortSlice                  	     304	   3927145 ns/op
+BenchmarkLibraryShapes/reversed/sorty.SortSlice                  	     302	   3943523 ns/op
+BenchmarkLibraryShapes/reversed/sorty.SortSlice                  	     303	   3924166 ns/op
+BenchmarkLibraryShapes/reversed/sorty.SortSlice                  	     306	   3908522 ns/op
+BenchmarkLibraryShapes/mod8/slices.Sort                          	     598	   2009722 ns/op
+BenchmarkLibraryShapes/mod8/slices.Sort                          	     594	   2014708 ns/op
+BenchmarkLibraryShapes/mod8/slices.Sort                          	     594	   2014368 ns/op
+BenchmarkLibraryShapes/mod8/slices.Sort                          	     594	   2016744 ns/op
+BenchmarkLibraryShapes/mod8/slices.Sort                          	     597	   2011274 ns/op
+BenchmarkLibraryShapes/mod8/blqsort.Sort                         	     559	   2141413 ns/op
+BenchmarkLibraryShapes/mod8/blqsort.Sort                         	     560	   2139973 ns/op
+BenchmarkLibraryShapes/mod8/blqsort.Sort                         	     559	   2141083 ns/op
+BenchmarkLibraryShapes/mod8/blqsort.Sort                         	     559	   2137444 ns/op
+BenchmarkLibraryShapes/mod8/blqsort.Sort                         	     559	   2140832 ns/op
+BenchmarkLibraryShapes/mod8/zermelo.Sort                         	     229	   5125837 ns/op
+BenchmarkLibraryShapes/mod8/zermelo.Sort                         	     234	   5082544 ns/op
+BenchmarkLibraryShapes/mod8/zermelo.Sort                         	     234	   5087937 ns/op
+BenchmarkLibraryShapes/mod8/zermelo.Sort                         	     232	   5095851 ns/op
+BenchmarkLibraryShapes/mod8/zermelo.Sort                         	     234	   5095071 ns/op
+BenchmarkLibraryShapes/mod8/zermelo.SortBYOB                     	     261	   4564137 ns/op
+BenchmarkLibraryShapes/mod8/zermelo.SortBYOB                     	     261	   4564622 ns/op
+BenchmarkLibraryShapes/mod8/zermelo.SortBYOB                     	     262	   4558651 ns/op
+BenchmarkLibraryShapes/mod8/zermelo.SortBYOB                     	     262	   4559090 ns/op
+BenchmarkLibraryShapes/mod8/zermelo.SortBYOB                     	     262	   4554317 ns/op
+BenchmarkLibraryShapes/mod8/sorty.SortSlice                      	     175	   6849062 ns/op
+BenchmarkLibraryShapes/mod8/sorty.SortSlice                      	     174	   6854248 ns/op
+BenchmarkLibraryShapes/mod8/sorty.SortSlice                      	     175	   6847434 ns/op
+BenchmarkLibraryShapes/mod8/sorty.SortSlice                      	     174	   6852564 ns/op
+BenchmarkLibraryShapes/mod8/sorty.SortSlice                      	     175	   6846185 ns/op
+BenchmarkLibraryShapes/xor/slices.Sort                           	      58	  20255807 ns/op
+BenchmarkLibraryShapes/xor/slices.Sort                           	      58	  20260351 ns/op
+BenchmarkLibraryShapes/xor/slices.Sort                           	      58	  20269533 ns/op
+BenchmarkLibraryShapes/xor/slices.Sort                           	      58	  20279826 ns/op
+BenchmarkLibraryShapes/xor/slices.Sort                           	      58	  20339497 ns/op
+BenchmarkLibraryShapes/xor/blqsort.Sort                          	      56	  21180530 ns/op
+BenchmarkLibraryShapes/xor/blqsort.Sort                          	      56	  21185070 ns/op
+BenchmarkLibraryShapes/xor/blqsort.Sort                          	      56	  21172637 ns/op
+BenchmarkLibraryShapes/xor/blqsort.Sort                          	      55	  21196206 ns/op
+BenchmarkLibraryShapes/xor/blqsort.Sort                          	      55	  21198552 ns/op
+BenchmarkLibraryShapes/xor/zermelo.Sort                          	      73	  14800370 ns/op
+BenchmarkLibraryShapes/xor/zermelo.Sort                          	      76	  14657136 ns/op
+BenchmarkLibraryShapes/xor/zermelo.Sort                          	      76	  14727372 ns/op
+BenchmarkLibraryShapes/xor/zermelo.Sort                          	      81	  14702967 ns/op
+BenchmarkLibraryShapes/xor/zermelo.Sort                          	      82	  14645081 ns/op
+BenchmarkLibraryShapes/xor/zermelo.SortBYOB                      	      84	  13984081 ns/op
+BenchmarkLibraryShapes/xor/zermelo.SortBYOB                      	      84	  13999611 ns/op
+BenchmarkLibraryShapes/xor/zermelo.SortBYOB                      	      84	  13977753 ns/op
+BenchmarkLibraryShapes/xor/zermelo.SortBYOB                      	      84	  13965299 ns/op
+BenchmarkLibraryShapes/xor/zermelo.SortBYOB                      	      84	  13942996 ns/op
+BenchmarkLibraryShapes/xor/sorty.SortSlice                       	      94	  13020590 ns/op
+BenchmarkLibraryShapes/xor/sorty.SortSlice                       	      97	  13133767 ns/op
+BenchmarkLibraryShapes/xor/sorty.SortSlice                       	      87	  13174682 ns/op
+BenchmarkLibraryShapes/xor/sorty.SortSlice                       	      94	  13279801 ns/op
+BenchmarkLibraryShapes/xor/sorty.SortSlice                       	      94	  13163975 ns/op
+PASS

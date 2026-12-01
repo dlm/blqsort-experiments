@@ -11,7 +11,7 @@ dependencies of blqsort itself.
 `./run-benchmarks.sh` runs the full careful suite (roughly half an hour)
 and writes the results plus a record of the environment (CPU, OS, Go
 version, blqsort version, commit of this repository, pinning, power
-state) to `results/<host>-<arch>/`. Plug laptops in: on battery the script
+state) to `results/<blqsort version>/<host>-<arch>/`. Plug laptops in: on battery the script
 refuses to run (override with `BLQ_ALLOW_BATTERY=1`), since battery power
 settings made every benchmark about 20% slower on the Intel machine. The rest of this section
 explains running parts by hand.
@@ -36,6 +36,28 @@ BLQ_PATTERNS=1 GOMAXPROCS=1 taskset -c 2 ./exp.test -test.run TestPatternTimes -
 
 `go test .` runs the correctness tests of everything here (generated
 specializations, the branchless pdqsort, the library comparisons).
+
+## Results
+
+`results/<blqsort version>/` holds the committed runs, one directory per
+machine, with a README that summarizes them in tables. The blqsort docs
+make qualitative claims plus a headline range labelled with the version it
+was measured at; the evidence lives here. Latest:
+[results/v0.1.1](results/v0.1.1/).
+
+Release order for blqsort:
+
+1. Tag the library.
+2. If the release touches sort code or generated code, or the Go version
+   used for benchmarking changes: move this repository to the new version
+   (`go get github.com/dlm/blqsort@<version>`, then `go generate`), run
+   `./run-benchmarks.sh` on each machine, and commit the results under
+   `results/<version>/` with a README like the previous one.
+3. If the headline range moved, update it in the blqsort README and the
+   `blqsortgen` package doc on `main`. That doesn't need its own tag.
+
+Other releases (a `go.mod` change, a docs fix) keep the last measured
+results; the range stays labelled with the version it was measured at.
 
 ## Experiments
 
