@@ -19,15 +19,19 @@
       in
       {
         devShells.default = pkgs.mkShell {
-          packages = with pkgs; [
-            git
-            go
-            golangci-lint
-            gopls
-            gotools
-            just
-            nixfmt
-          ];
+          packages =
+            with pkgs;
+            [
+              git
+              go
+              golangci-lint
+              gopls
+              gotools
+              just
+              nixfmt
+            ]
+            # branch-miss counts in run-benchmarks.sh
+            ++ lib.optionals stdenv.isLinux [ perf ];
         };
       }
     );

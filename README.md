@@ -16,6 +16,15 @@ refuses to run (override with `BLQ_ALLOW_BATTERY=1`), since battery power
 settings made every benchmark about 20% slower on the Intel machine. The rest of this section
 explains running parts by hand.
 
+On Linux with `perf` (in the dev shell), the suite also counts branch
+mispredictions for the four comparator benchmarks (`slices.SortFunc` and
+`blqsort.SortFunc`, each with `cmp.Compare` and with a branch-free
+comparator) and comparator calls per element. It counts user-space events
+only, so the default `kernel.perf_event_paranoid=2` is enough, without root.
+Elsewhere it skips that part and says why in `env.txt`.
+`BLQ_ONLY=perf ./run-benchmarks.sh` runs just this part (a few minutes) and
+records its environment in `env-perf.txt`.
+
 
 Benchmarks are sensitive to CPU frequency scaling and, on hybrid CPUs, to
 which core they land on (unpinned runs varied by up to 30%). Pin to one
