@@ -1,0 +1,6 @@
+per element: (count at 25 sorts - count at 5 sorts) / 20 sorts / 1M elements, median of 5
+benchmark        instructions  branches  branch-misses
+std-cmpCompare         792.55    191.71           9.44
+std-branchfree         803.75    139.46           9.31
+blq-cmpCompare        1152.30    179.03          11.02
+blq-branchfree        1162.87    125.91           2.03

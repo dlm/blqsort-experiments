@@ -23,6 +23,19 @@ Each directory has:
 | `threshold.txt` | fresh inputs around blqsort's small-path switch at 1025 elements (`BenchmarkThreshold`) |
 | `patterns.txt` | the Bentley-McIlroy pattern tables; each case is the minimum of 7 timings |
 
+`zbornak-x86_64/` also has branch-miss counts, added later with
+`BLQ_ONLY=perf` at commit
+[f676a3f](https://github.com/dlm/blqsort-experiments/tree/f676a3f82407)
+(the benchmark code is unchanged since feb312b, so they measure the same
+sorts):
+
+| File | Contents |
+|---|---|
+| `env-perf.txt` | the environment of that run, like `env.txt` |
+| `perf.csv` | one row per `perf stat` run: user-space instructions, branches and branch misses for the four comparator benchmarks, at 5 and 25 sorts, 5 times each |
+| `perf.txt` | per element: (count at 25 sorts - count at 5 sorts) / 20 sorts / 1M elements, median of 5 |
+| `compares.txt` | comparator calls per element (`TestCountCompares`) |
+
 `crossover.txt` and `threshold.txt` use ns/sort: each benchmark op sorts a
 batch of about 1M elements in total, so use the ns/sort column, not ns/op.
 Everything below is a median of the runs, single-threaded
@@ -73,6 +86,24 @@ sizes are from `BenchmarkCrossover`, with fresh inputs):
 
 From 32-byte records up, a pdqsort specialized the same way was faster
 than the generated blqsort.
+
+## Branch mispredictions with a comparator (Intel)
+
+1M random 8-byte records, sorted with a comparator built from `cmp.Compare`
+or a branch-free one (`perf.txt`):
+
+| | comparator | mispredictions per element | ms |
+|---|---|---|---|
+| `slices.SortFunc` | `cmp.Compare` | 9.4 | 92 |
+| | branch-free | 9.3 | 92 |
+| `blqsort.SortFunc` | `cmp.Compare` | 11.0 | 122 |
+| | branch-free | 2.0 | 54 |
+
+Times are from `records.txt`. Both sorts call the comparator about 21 times
+per element (`compares.txt`). `cmp.Compare`'s branches cost `slices.SortFunc`
+almost nothing, but they add about 9 mispredictions per element, about 0.4
+per comparison, to blqsort, which explains why it is slower than
+`slices.SortFunc` with `cmp.Compare` and faster with a branch-free comparator.
 
 ## Fresh vs repeated small inputs
 

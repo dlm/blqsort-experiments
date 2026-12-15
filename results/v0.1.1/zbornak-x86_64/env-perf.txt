@@ -1,0 +1,13 @@
+date:    2026-12-15T04:21:08Z
+host:    zbornak
+os:      Linux 6.18.57 x86_64
+cpu:     Intel(R) Core(TM) Ultra X7 358H
+go:      go version go1.26.10 linux/amd64
+blqsort: v0.1.1
+experiments: blog-post-1-runs-3-gf676a3f82407
+pinned:  yes, taskset -c 3
+power:   AC Power, governor powersave, epp balance_performance, platform profile performance
+
+commands:
++ GOMAXPROCS=1 perf stat -x, -e cpu_core/instructions/u,cpu_core/branches/u,cpu_core/branch-misses/u taskset -c 3 exp.test -test.run '^$' -test.bench <pattern> -test.benchtime={5,25}x, 5 times each
++ GOMAXPROCS=1 taskset -c 3 exp.test -test.run ^TestCountCompares$ -test.v

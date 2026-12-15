@@ -1,0 +1,5 @@
+=== RUN   TestCountCompares
+    compares_test.go:32: slices.SortFunc: 21.15 compares/elem
+    compares_test.go:32: blqsort.SortFunc: 21.23 compares/elem
+--- PASS: TestCountCompares (0.23s)
+PASS
